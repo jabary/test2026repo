@@ -1,2 +1,2 @@
-This is the first main
+This is the first feature
 A new line was added
